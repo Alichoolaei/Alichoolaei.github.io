@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ali Choolaei – Musician, Improviser &amp; Sound Artist</title>
+<meta name="description" content="Ali Choolaei is an Iranian musician, improviser and sound artist based in Germany, working with Persian instruments, electronics and sound design, and making music for film.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Instrument+Sans:wght@400;500&display=swap');
+:root{
+  --lapis:#111b36; --lapis-2:#18264a; --ivory:#ece8dc; --muted:#a9b0c4;
+  --turquoise:#5cc2b8; --saffron:#f0b03c; --line:#2b3a66;
+  --serif:'Fraunces',Georgia,serif;
+  --sans:'Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--lapis);color:var(--ivory);font:17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--saffron);text-underline-offset:3px}
+a:hover{color:var(--ivory)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--saffron);outline-offset:3px}
+
+/* Hero */
+.hero{position:relative;display:flex;flex-direction:column;justify-content:center;padding:6rem 6vw 3rem;overflow:hidden}
+.hero-text{position:relative;max-width:860px;width:100%;margin:0 auto}
+.carpet-h1{margin:0}
+.carpet-h1 svg{display:block;width:100%;height:auto}
+.hero h1{font:500 clamp(3rem,11vw,8.5rem)/.9 var(--serif);letter-spacing:-.02em;margin:0 0 1.2rem}
+nav{position:absolute;top:calc(env(safe-area-inset-top,0px) + 1.2rem);left:6vw;display:flex;gap:1.4rem;font-size:.95rem}
+nav a{color:var(--ivory);text-decoration:none;border-bottom:1px solid var(--line)}
+nav a:hover{border-color:var(--saffron);color:var(--ivory)}
+
+
+/* Sections */
+main{padding:0 6vw}
+section{max-width:960px;margin:0 auto;padding:6rem 0 2rem}
+h2{font:500 clamp(2rem,4vw,2.8rem)/1.1 var(--serif);color:var(--saffron);margin:0 0 1.8rem}
+.about p{max-width:60ch;font-size:1.12rem;margin:0 0 1.1rem}
+
+/* Film list */
+.work{border-top:1px solid var(--line)}
+.film{padding:1.5rem 0;border-bottom:1px solid var(--line)}
+.date{font:400 .95rem var(--sans);color:var(--saffron);letter-spacing:.02em;margin-left:.3rem;white-space:nowrap}
+.film h3{font:600 1.5rem/1.25 var(--serif);margin:0}
+.film .by{margin:.15rem 0 .5rem;color:var(--muted);font-size:.95rem}
+.film .links{display:flex;flex-wrap:wrap;gap:1.2rem;font-size:.95rem}
+h1,h2,h3,.film .desc{margin:0 0 .7rem;max-width:62ch}
+@media(max-width:600px){nav{flex-wrap:wrap;gap:.4rem 1rem;right:6vw;font-size:.85rem}}
+
+/* Contact */
+.contact p{max-width:50ch;margin:0 0 1rem}
+footer{max-width:960px;margin:0 auto;padding:5rem 0 3rem;color:var(--muted);font-size:.9rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <nav aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#installation">Installation</a>
+    <a href="#film">Music for Picture</a>
+    <a href="#performances">Performances</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="hero-text">
+    <h1 class="carpet-h1">
+      <svg viewBox="0 0 800 500" role="img" aria-label="Ali Choolaei, written in the centre medallion of a Persian carpet">
+        <title>Ali Choolaei</title>
+        <defs>
+          <pattern id="fr" width="6" height="12" patternUnits="userSpaceOnUse"><line x1="3" y1="0" x2="3" y2="12" stroke="#ece8dc" stroke-opacity=".55" stroke-width="1.6"/></pattern>
+          <pattern id="bord" x="48" y="30" width="44" height="44" patternUnits="userSpaceOnUse"><rect width="44" height="44" fill="#14213f"/><path d="M22 5 L39 22 L22 39 L5 22Z" fill="#d9a441"/><path d="M22 12 L32 22 L22 32 L12 22Z" fill="#14213f"/><circle cx="22" cy="22" r="4" fill="#5cc2b8"/></pattern>
+          <pattern id="lat" x="100" y="82" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M20 4 L36 20 L20 36 L4 20Z" fill="none" stroke="#ece8dc" stroke-opacity=".14" stroke-width="1"/><circle cx="20" cy="20" r="1.6" fill="#5cc2b8" fill-opacity=".35"/></pattern>
+        </defs>
+        <rect x="0" y="22" width="30" height="456" fill="url(#fr)"/>
+        <rect x="770" y="22" width="30" height="456" fill="url(#fr)"/>
+        <rect x="30" y="10" width="740" height="480" fill="#c27d12"/>
+        <rect x="42" y="22" width="716" height="456" fill="none" stroke="#ece8dc" stroke-opacity=".5" stroke-width="1"/>
+        <path fill-rule="evenodd" fill="url(#bord)" d="M48 30H752V470H48Z M92 74V426H708V74Z"/>
+        <rect x="96" y="78" width="608" height="344" fill="none" stroke="#d9a441" stroke-width="1.5"/>
+        <rect x="100" y="82" width="600" height="336" fill="#18264a"/>
+        <rect x="100" y="82" width="600" height="336" fill="url(#lat)"/>
+        <g fill="#c27d12" stroke="#f6e2b0" stroke-width="1.5">
+          <path d="M100 82H180A80 80 0 0 1 100 162Z"/><path d="M700 82H620A80 80 0 0 0 700 162Z"/>
+          <path d="M100 418H180A80 80 0 0 0 100 338Z"/><path d="M700 418H620A80 80 0 0 1 700 338Z"/>
+        </g>
+        <g fill="#f6e2b0"><path d="M132 106l10 10-10 10-10-10z"/><path d="M668 106l10 10-10 10-10-10z"/><path d="M132 374l10 10-10 10-10-10z"/><path d="M668 374l10 10-10 10-10-10z"/></g>
+        <g fill="#5cc2b8"><path d="M150 232l18 18-18 18-18-18z"/><path d="M650 232l18 18-18 18-18-18z"/><path d="M400 98l12 12-12 12-12-12z"/><path d="M400 378l12 12-12 12-12-12z"/></g>
+        <path d="M400 120C480 120 570 190 612 250C570 310 480 380 400 380C320 380 230 310 188 250C230 190 320 120 400 120Z" fill="#c27d12" stroke="#f6e2b0" stroke-width="3"/>
+        <path transform="translate(400 250) scale(.87) translate(-400 -250)" d="M400 120C480 120 570 190 612 250C570 310 480 380 400 380C320 380 230 310 188 250C230 190 320 120 400 120Z" fill="#14213f" stroke="#ece8dc" stroke-opacity=".7" stroke-width="1.5"/>
+        <path d="M400 142l7 7-7 7-7-7zM400 344l7 7-7 7-7-7z" fill="#d9a441"/>
+        <text x="400" y="240" text-anchor="middle" style="font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:50px;fill:#ece8dc">Ali</text>
+        <text x="400" y="304" text-anchor="middle" style="font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:56px;fill:#ece8dc;letter-spacing:-1px">Choolaei</text>
+      </svg>
+    </h1>
+  </div>
+</header>
+
+<main>
+  <section id="about" class="about">
+    <h2>About</h2>
+    <p>Ali Choolaei is an Iranian musician, improviser and sound artist based in Germany who enjoys improvising and exploring new sounds. He plays traditional Persian instruments such as the setar, the tar and the kamancheh, and also works with electronics and sound design.</p>
+    <p>He also makes music for films and experiments with new approaches to music and sound installations.</p>
+  </section>
+
+  <section id="installation">
+    <h2>Sound Installation</h2>
+    <div class="work">
+      <article class="film">
+        <div>
+          <h3>Singing Ulmus</h3>
+          <p class="by">Sound installation. Prager Platz, Berlin.</p>
+          <p class="desc">A trunk of an American elm (<em>Ulmus americana</em>), carbonized and sealed with tung oil, becomes an instrument. A piezo sensor inside the wood is connected to a Raspberry Pi. When someone knocks on the trunk, the Pi reads the sensor and the tree answers with sound.</p>
+          <p class="by">Materials: carbonized American elm, tung oil, piezo sensor, Raspberry Pi.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="film">
+    <h2>Music for Picture</h2>
+    <div class="work">
+
+      <article class="film">
+        <div>
+          <h3>Ça reste entre nous <span class="date">(2026)</span></h3>
+          <p class="by">Documentary film by Maryam Shapoorian. Original music.</p>
+          <div class="links">
+            <a href="https://www.film-documentaire.fr/4DACTION/w_fiche_film/78906">Film page</a>
+            <a href="https://vimeo.com/1164568932">Trailer</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="film">
+        <div>
+          <h3>LandStone <span class="date">(2026)</span></h3>
+          <p class="by">Documentary film by Faraz Fadaian. Original music.</p>
+          <div class="links"><a href="https://www.swissfilms.ch/de/movie/landstone/344b49749e8f461eb1f1e583ef456841">Film page</a></div>
+        </div>
+      </article>
+
+      <article class="film">
+        <div>
+          <h3>A Place of Gradual Decline <span class="date">(2026)</span></h3>
+          <p class="by">Music for photographic work by Farshad Fadaian.</p>
+          <div class="links"><a href="https://www.farshadfadaian.com/a-place-of-gradual-decline">View work</a></div>
+        </div>
+      </article>
+
+      <article class="film">
+        <div>
+          <h3>Vincilla – Vanilla <span class="date">(2025–2026)</span></h3>
+          <p class="by">Short film by Manuel Höhne. Original music.</p>
+          <div class="links"><a href="https://www.crew-united.com/de/Vincilla-Vanilla__352782.html">Film page</a></div>
+        </div>
+      </article>
+
+      <article class="film">
+        <div>
+          <h3>The Doorway <span class="date">(2025–2026)</span></h3>
+          <p class="by">Short film by Shirin Ashkari. Original music and sound design.</p>
+          <div class="links">
+            <a href="https://www.crew-united.com/en/The-Doorway__379567.html">Film page</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="film">
+        <div>
+          <h3>Die Schatten von Ciudad Juárez <span class="date">(2025)</span></h3>
+          <p class="by">Short film by Manuel Höhne. Original music.</p>
+          <div class="links"><a href="https://www.crew-united.com/de/Die-Schatten-von-Ciudad-Juarez__360472.html">Film page</a></div>
+        </div>
+      </article>
+
+      <article class="film">
+        <div>
+          <h3>The House Whose Sun Was Stolen <span class="date">(2025)</span></h3>
+          <p class="by">Documentary by Farshad Fadaian. Original music.</p>
+          <div class="links"><a href="https://www.farshadfadaian.com/the-house-whose-sun-was-stolen">Film page</a></div>
+        </div>
+      </article>
+
+      <article class="film">
+        <div>
+          <h3>It's Confusing <span class="date">(2024–2025)</span></h3>
+          <p class="by">Short film by Shirin Ashkari. Original music.</p>
+          <div class="links"><a href="https://www.crew-united.com/en/It-s-Confusing-Internetfilm__344939.html">Film page</a></div>
+        </div>
+      </article>
+
+      <article class="film">
+        <div>
+          <h3>Luckless Lake <span class="date">(2024)</span></h3>
+          <p class="by">Documentary by Faraz Fadaian. Original music.</p>
+          <div class="links"><a href="https://www.farshadfadaian.com/luckless-lake">Film page</a></div>
+        </div>
+      </article>
+
+      <article class="film">
+        <div>
+          <h3>92-1 <span class="date">(2017)</span></h3>
+          <p class="by">Documentary by Farshad Fadaian. Original music.</p>
+          <div class="links"><a href="https://www.farshadfadaian.com/92-1">Film page</a></div>
+        </div>
+      </article>
+
+      <article class="film">
+        <div>
+          <h3>Sugarcane Field Lovers <span class="date">(2016)</span></h3>
+          <p class="by">Documentary by Farshad Fadaian. Original music.</p>
+          <div class="links"><a href="https://www.farshadfadaian.com/sugarcane-field-lovers">Film page</a></div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="performances">
+    <h2>Performances</h2>
+    <div class="work">
+
+      <article class="film">
+        <div>
+          <h3>10or MØSAIC <span class="date">(2026)</span></h3>
+          <p class="by">Live performance. Guest musician, kamancheh.</p>
+          <p class="desc">Guest kamancheh performances with 10or MØSAIC at Studio db and Arkaoda in Berlin.</p>
+          <div class="links"><a href="https://10or.xyz/events-upcoming-shows">Events &amp; performances</a></div>
+        </div>
+      </article>
+
+      <article class="film">
+        <div>
+          <h3>These Layers Are Not Mine <span class="date">(2026)</span></h3>
+          <p class="by">Live performance. Kamancheh.</p>
+          <p class="desc">A live kamancheh performance in the gallery of painter Shirin Ashkari, at RONDELLprojectspace (B.L.O. Ateliers, Kaskelstr. 55, 10317 Berlin).</p>
+          <div class="links"><a href="https://shirinashkari.com/paintings">Shirin Ashkari</a></div>
+        </div>
+      </article>
+
+      <article class="film">
+        <div>
+          <h3>Klangteppich Festival <span class="date">(2018)</span></h3>
+          <p class="by">Tar and setar. With Valentina Bellanova and Renu.</p>
+          <p class="desc">A performance for tar and setar alongside Valentina Bellanova and Renu at Salon am Moritzplatz, Berlin. The festival is documented on Bandcamp.</p>
+          <div class="links"><a href="https://klangteppichberlin.bandcamp.com/album/festival-2018">Festival 2018 on Bandcamp</a></div>
+        </div>
+      </article>
+
+      <article class="film">
+        <div>
+          <h3>Higher Resonance, Holzmarkt 25 <span class="date">(2017)</span></h3>
+          <p class="by">Collaborative audiovisual performance. Tar.</p>
+          <p class="desc">An audiovisual performance presented by Higher Resonance in collaboration with Birdmilk Collective, with Ali Choolaei on tar, vocals by Hani Mojtahedy, modular synthesizer by Sacha Ketterlin, immersive surround sound by Wisp and Sweet Audio, and visuals by MXMI.</p>
+          <div class="links"><a href="https://www.facebook.com/higherResonance/">Higher Resonance</a></div>
+        </div>
+      </article>
+
+      <article class="film">
+        <div>
+          <h3>Concerts in Jena and Weimar <span class="date">(2017)</span></h3>
+          <p class="by">Tar. Germany.</p>
+          <p class="desc">Collaborative concerts in Weimar and Jena as a tar player, alongside Ali Ghamsari, the acclaimed pianist Lusine Khachatryan, Ali Omidi and Mostafa Omidi.</p>
+        </div>
+      </article>
+
+      <article class="film">
+        <div>
+          <h3>Mehmani Koochak (A Small Party) <span class="date">(2016)</span></h3>
+          <p class="by">Iran tour. Tar and setar, in Ali Ghamsari’s ensemble.</p>
+          <p class="desc">A tour through Rasht, Bandar Abbas, Torbat-e Heydarieh and Yazd, performing classical Iranian improvisations and multimodal compositions.</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>For film scores, sound installations and collaborations, write to
+      <a href="mailto:alichoolaei@gmail.com">alichoolaei@gmail.com</a>.</p>
+    <p>Also on <a href="https://www.instagram.com/alichoolaei/" target="_blank" rel="noopener">Instagram</a>.</p>
+  </section>
+</main>
+
+<footer>© <span id="y">2026</span> Ali Choolaei</footer>
+
+<script>
+document.getElementById('y').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
